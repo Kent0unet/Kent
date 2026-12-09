@@ -1,8 +1,8 @@
 {
   "twitch": {
-    "live": true,
-    "title": "⚡[🎁DROPS✅] Découverte Time - On découvre des nouveaux jeux⚡",
+    "live": false,
+    "title": null,
     "url": "https://www.twitch.tv/kent_fr"
   },
-  "updated": "2026-12-08T16:50:58Z"
+  "updated": "2026-12-09T02:12:26Z"
 }
